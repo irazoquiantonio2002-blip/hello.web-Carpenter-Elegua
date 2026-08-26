@@ -1,0 +1,720 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carpenter Elegua — Carpintería y Remodelaciones a la Medida</title>
+  <meta name="description" content="Carpenter Elegua: carpintería y remodelaciones personalizadas. Cocinas integrales, bares y vinotecas, tinas y decks de madera exterior, puertas, closets y pérgolas. Materiales de alta calidad, técnicas avanzadas y atención al detalle. Usted lo imagina, nosotros lo creamos.">
+  <meta name="keywords" content="carpintería, remodelaciones, cocinas integrales, closets a la medida, bares de madera, tinas de madera exterior, pérgolas, puertas de madera, muebles a medida, Carpenter Elegua">
+  <meta property="og:title" content="Carpenter Elegua — Usted Lo Imagina, Nosotros Lo Creamos">
+  <meta property="og:description" content="Carpintería y remodelaciones a la medida: cocinas, bares, tinas y decks de madera, puertas, closets y pérgolas. Calidad, detalle y oficio en cada proyecto.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="imagenes/tina-madera-exterior-1.jpeg">
+  <link rel="icon" type="image/jpeg" href="imagenes/logo-carpenter-elegua.jpeg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700;800;900&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- LOADER -->
+<div id="loader" aria-hidden="true">
+  <div class="ld-logo">
+    <span class="logo-mark logo-mark--lg"><img src="imagenes/logo-carpenter-elegua.jpeg" alt="" class="logo-mark-img"></span>
+    <div class="ld-ring"></div>
+  </div>
+  <div class="ld-brand">
+    <p class="ld-name">CARPENTER <em>ELEGUA</em></p>
+    <p class="ld-tag">"Usted lo imagina, nosotros lo creamos"</p>
+  </div>
+  <div class="ld-progress">
+    <div class="ld-track"><div class="ld-fill"></div></div>
+    <p class="ld-note">Cargando</p>
+  </div>
+</div>
+
+<!-- NAV -->
+<nav id="nav" role="navigation" aria-label="Menú principal">
+  <div class="nav-wrap">
+    <a href="#" class="logo" aria-label="Carpenter Elegua">
+      <span class="logo-mark"><img src="imagenes/logo-carpenter-elegua.jpeg" alt="Carpenter Elegua" class="logo-mark-img"></span>
+      <div class="logo-word">CARPENTER <em>ELEGUA</em></div>
+    </a>
+    <ul class="nav-links" role="list">
+      <li><a href="#about">Nosotros</a></li>
+      <li><a href="#services">Servicios</a></li>
+      <li><a href="#proyectos">Proyectos</a></li>
+      <li><a href="#why">Por Qué Elegirnos</a></li>
+      <li><a href="#contact" class="nav-cta">Solicitar Cotización</a></li>
+    </ul>
+    <button class="hamburger" id="ham" aria-label="Abrir menú" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<div id="mob" class="mob-menu" role="navigation" aria-label="Menú móvil">
+  <a href="#about">Nosotros</a>
+  <a href="#services">Servicios</a>
+  <a href="#proyectos">Proyectos</a>
+  <a href="#why">Por Qué Elegirnos</a>
+  <a href="#contact">Solicitar Cotización</a>
+</div>
+
+<main>
+
+<!-- HERO -->
+<section id="hero" aria-label="Encabezado principal">
+  <div class="hero-bg" aria-hidden="true"></div>
+  <div class="hero-ov" aria-hidden="true"></div>
+  <canvas id="pcanvas" class="particle-canvas" aria-hidden="true"></canvas>
+
+  <div class="hero-body">
+    <div class="wrap">
+      <p class="hero-eyebrow">Carpenter Elegua · Carpintería &amp; Remodelaciones</p>
+      <h1 class="hero-h1">
+        <span class="h1-line"><span class="h1-inner">Usted Lo Imagina,</span></span>
+        <span class="h1-line"><span class="h1-inner">Nosotros Lo</span></span>
+        <span class="h1-line h1-accent"><span class="h1-inner">Creamos</span></span>
+      </h1>
+      <p class="hero-typewriter" aria-label="Especialidades">
+        <span class="tw-label">Diseñamos y fabricamos:</span>
+        <span class="tw-text" id="twText"></span><span class="tw-cursor" aria-hidden="true">|</span>
+      </p>
+      <p class="hero-p">
+        Creamos y restauramos espacios con soluciones de carpintería totalmente personalizadas. Materiales de alta calidad, técnicas avanzadas y atención al detalle en cada proyecto de interiores y exteriores.
+      </p>
+      <div class="hero-btns">
+        <a href="#contact" class="btn-primary">
+          Solicitar Cotización
+          <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+        <a href="#proyectos" class="btn-secondary">Ver Nuestros Proyectos</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-stats" aria-label="Cifras clave">
+    <div class="wrap">
+      <div class="stats-row">
+        <div class="stat-col">
+          <span class="stat-val" data-hero-count="6" data-prefix="" data-suffix="">0</span>
+          <span class="stat-lbl">Especialidades de carpintería</span>
+        </div>
+        <div class="stat-col">
+          <span class="stat-val" data-hero-count="2" data-prefix="" data-suffix="">0</span>
+          <span class="stat-lbl">Interiores y exteriores</span>
+        </div>
+        <div class="stat-col">
+          <span class="stat-val" data-hero-count="100" data-prefix="" data-suffix="%">0%</span>
+          <span class="stat-lbl">Diseños a la medida</span>
+        </div>
+        <div class="stat-col">
+          <span class="stat-val">Lun–Sáb</span>
+          <span class="stat-lbl">8:00 a.m. – 10:00 p.m.</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-deco" aria-hidden="true">
+    <div class="hero-orb hero-orb--1"></div>
+    <div class="hero-orb hero-orb--2"></div>
+    <div class="hero-beam"></div>
+  </div>
+  <div class="hero-badge" aria-hidden="true">
+    <span class="hb-dot"></span>
+    <span class="hb-text">Usted lo imagina, nosotros lo creamos</span>
+  </div>
+</section>
+
+<!-- TRUST BAR -->
+<section id="trust" aria-label="Especialidades">
+  <div class="wrap">
+    <div class="trust-row rev">
+      <p class="trust-label">Lo que fabricamos</p>
+      <div class="trust-chips">
+        <span class="trust-chip">Cocinas Integrales</span>
+        <span class="trust-chip">Bares y Vinotecas</span>
+        <span class="trust-chip">Tinas y Decks de Madera</span>
+        <span class="trust-chip">Puertas y Closets</span>
+        <span class="trust-chip">Pérgolas y Exteriores</span>
+        <span class="trust-chip">Oficinas y Negocios</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section bg-white">
+  <div class="wrap">
+    <div class="about-grid">
+      <div class="about-img-wrap rev from-l">
+        <div class="about-img-main">
+          <img
+            src="imagenes/cocina-integral-madera.jpeg"
+            alt="Cocina integral de madera fabricada a la medida por Carpenter Elegua" loading="lazy">
+        </div>
+        <div class="about-accent">
+          <p class="a-num">A Medida</p>
+          <p class="a-lbl">Cada proyecto, diseñado para ti</p>
+        </div>
+      </div>
+      <div class="about-text rev">
+        <p class="eyebrow">Quiénes somos</p>
+        <h2 class="heading heading--shine">Carpintería y Remodelación Hecha con Oficio</h2>
+        <p>Carpenter Elegua es una empresa especializada en servicios de carpintería y remodelaciones. Nos dedicamos a la creación y restauración de espacios, ofreciendo soluciones personalizadas para cada cliente que busca calidad, atención al detalle y un enfoque innovador en el diseño de interiores y exteriores.</p>
+        <p>Lo que nos distingue es el compromiso por ofrecer resultados que superan las expectativas: utilizamos materiales de alta calidad y técnicas avanzadas en cada proyecto, desde cocinas integrales y bares a la medida hasta tinas, pérgolas y estructuras de madera para exterior.</p>
+        <div class="about-stats">
+          <div class="a-stat">
+            <p class="a-stat-n" data-count="6" data-prefix="" data-suffix=""></p>
+            <p class="a-stat-l">Especialidades</p>
+          </div>
+          <div class="a-stat">
+            <p class="a-stat-n" data-count="2" data-prefix="" data-suffix=""></p>
+            <p class="a-stat-l">Interiores y exteriores</p>
+          </div>
+          <div class="a-stat">
+            <p class="a-stat-n" data-count="100" data-prefix="" data-suffix="%"></p>
+            <p class="a-stat-l">Materiales de calidad</p>
+          </div>
+          <div class="a-stat">
+            <p class="a-stat-n">L–S</p>
+            <p class="a-stat-l">Días de atención</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="section bg-off">
+  <div class="wrap">
+    <div class="section-head section-head--center rev">
+      <p class="eyebrow">Lo que hacemos</p>
+      <h2 class="heading heading--shine">Carpintería a la Medida, Sin Complicaciones</h2>
+      <p class="sub">Soluciones personalizadas para cada espacio, con materiales de alta calidad y técnicas avanzadas.</p>
+    </div>
+    <div class="svc-grid">
+
+      <div class="svc-card rev d1">
+        <span class="svc-num" aria-hidden="true">01</span>
+        <div class="svc-icon ic-gold">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C9A24B" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M3 3h18v6H3z"/>
+            <path d="M3 9h18v12H3z"/>
+            <path d="M8 13h3v4H8zM13 13h3v4h-3z"/>
+          </svg>
+        </div>
+        <h3>Cocinas Integrales</h3>
+        <p>Diseño y fabricación de cocinas integrales a la medida, con acabados en madera de calidad y aprovechamiento total del espacio.</p>
+        <p class="svc-models">Gabinetes, alacenas, cubiertas e islas a medida</p>
+        <div class="svc-tags">
+          <span class="tag tag-gold">Gabinetes</span>
+          <span class="tag tag-gold">Alacenas</span>
+          <span class="tag tag-gold">Islas</span>
+        </div>
+      </div>
+
+      <div class="svc-card rev d2">
+        <span class="svc-num" aria-hidden="true">02</span>
+        <div class="svc-icon ic-gold">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C9A24B" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M8 3v7a4 4 0 0 0 8 0V3"/>
+            <path d="M12 14v7M9 21h6"/>
+          </svg>
+        </div>
+        <h3>Bares y Vinotecas</h3>
+        <p>Barras, cavas y muebles de entretenimiento fabricados a medida, combinando madera y acabados de primer nivel.</p>
+        <p class="svc-models">Barras, cavas, cristaleros y muebles de TV</p>
+        <div class="svc-tags">
+          <span class="tag tag-gold">Barras</span>
+          <span class="tag tag-gold">Cavas</span>
+          <span class="tag tag-gold">Entretenimiento</span>
+        </div>
+      </div>
+
+      <div class="svc-card rev d3">
+        <span class="svc-num" aria-hidden="true">03</span>
+        <div class="svc-icon ic-gold">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C9A24B" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M3 12h18M4 12v6a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-6"/>
+            <path d="M7 12V8a5 5 0 0 1 10 0v4"/>
+          </svg>
+        </div>
+        <h3>Tinas y Decks Exteriores</h3>
+        <p>Estructuras de madera para exterior: tinas, decks y revestimientos resistentes a la intemperie, con acabados de spa.</p>
+        <p class="svc-models">Tinas de madera, decks y saunas</p>
+        <div class="svc-tags">
+          <span class="tag tag-gold">Tinas</span>
+          <span class="tag tag-gold">Decks</span>
+          <span class="tag tag-gold">Saunas</span>
+        </div>
+      </div>
+
+      <div class="svc-card rev d4">
+        <span class="svc-num" aria-hidden="true">04</span>
+        <div class="svc-icon ic-gold">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C9A24B" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="4" y="2" width="16" height="20" rx="1"/>
+            <circle cx="15" cy="12" r="0.8" fill="#C9A24B"/>
+          </svg>
+        </div>
+        <h3>Puertas y Closets</h3>
+        <p>Fabricación e instalación de puertas, closets y carpintería de interiores con acabados finos y ajuste perfecto.</p>
+        <p class="svc-models">Puertas, closets y vestidores a medida</p>
+        <div class="svc-tags">
+          <span class="tag tag-gold">Puertas</span>
+          <span class="tag tag-gold">Closets</span>
+          <span class="tag tag-gold">Interiores</span>
+        </div>
+      </div>
+
+      <div class="svc-card rev d5">
+        <span class="svc-num" aria-hidden="true">05</span>
+        <div class="svc-icon ic-gold">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C9A24B" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M3 8l9-5 9 5"/>
+            <path d="M5 8v13M19 8v13M9 8v13M15 8v13"/>
+          </svg>
+        </div>
+        <h3>Pérgolas y Estructuras Exteriores</h3>
+        <p>Pérgolas, techumbres y estructuras de madera para exterior que amplían y embellecen tus espacios al aire libre.</p>
+        <p class="svc-models">Pérgolas, techumbres y revestimientos</p>
+        <div class="svc-tags">
+          <span class="tag tag-gold">Pérgolas</span>
+          <span class="tag tag-gold">Techumbres</span>
+          <span class="tag tag-gold">Exterior</span>
+        </div>
+      </div>
+
+      <div class="svc-card rev d6">
+        <span class="svc-num" aria-hidden="true">06</span>
+        <div class="svc-icon ic-gold">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C9A24B" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2" y="7" width="20" height="14" rx="1.5"/>
+            <path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/>
+          </svg>
+        </div>
+        <h3>Remodelación de Oficinas y Negocios</h3>
+        <p>Remodelación y mobiliario a medida para oficinas, recepciones y espacios comerciales, cuidando cada detalle.</p>
+        <p class="svc-models">Recepciones, estaciones de trabajo y mobiliario</p>
+        <div class="svc-tags">
+          <span class="tag tag-gold">Oficinas</span>
+          <span class="tag tag-gold">Recepciones</span>
+          <span class="tag tag-gold">Mobiliario</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- PROYECTOS -->
+<section id="proyectos" class="section bg-white">
+  <div class="wrap">
+    <div class="prod-header rev">
+      <div>
+        <p class="eyebrow">Trabajos Realizados</p>
+        <h2 class="heading heading--shine">Proyectos Que Hablan Por Nosotros</h2>
+      </div>
+      <a href="#contact" class="btn-outline">Solicitar Cotización</a>
+    </div>
+    <div class="prod-grid">
+
+      <div class="prod-card rev d1">
+        <div class="prod-photo">
+          <img src="imagenes/cocina-integral-madera.jpeg" alt="Cocina integral en madera fabricada por Carpenter Elegua" loading="lazy">
+        </div>
+        <h3>Cocina Integral en Madera</h3>
+        <p>Gabinetes altos y bajos, cubierta y espacio para electrodomésticos, con acabado cálido en madera.</p>
+        <a class="prod-pill" href="#contact" data-service="Cocina integral">Cotizar este proyecto</a>
+      </div>
+
+      <div class="prod-card rev d2">
+        <div class="prod-photo">
+          <img src="imagenes/barra-vinoteca-madera-2.jpeg" alt="Bar y vinoteca de madera con frente de piedra fabricado por Carpenter Elegua" loading="lazy">
+        </div>
+        <h3>Bar y Vinoteca a Medida</h3>
+        <p>Barra curva con frente de piedra, cava, cristalero y mueble de TV integrados.</p>
+        <a class="prod-pill" href="#contact" data-service="Bar / vinoteca">Cotizar este proyecto</a>
+      </div>
+
+      <div class="prod-card rev d3">
+        <div class="prod-photo">
+          <img src="imagenes/tina-madera-exterior-1.jpeg" alt="Tina y sauna de madera para exterior construidas por Carpenter Elegua" loading="lazy">
+        </div>
+        <h3>Tina y Sauna de Madera</h3>
+        <p>Estructura de madera para exterior con tina integrada, sauna y deck perimetral.</p>
+        <a class="prod-pill" href="#contact" data-service="Tina / deck exterior">Cotizar este proyecto</a>
+      </div>
+
+      <div class="prod-card rev d4">
+        <div class="prod-photo">
+          <img src="imagenes/puertas-interiores-carpinteria.jpeg" alt="Puertas de interior instaladas por Carpenter Elegua" loading="lazy">
+        </div>
+        <h3>Puertas de Interior</h3>
+        <p>Fabricación e instalación de puertas con marco y acabado impecable.</p>
+        <a class="prod-pill" href="#contact" data-service="Puertas / closets">Cotizar este proyecto</a>
+      </div>
+
+      <div class="prod-card rev d5">
+        <div class="prod-photo">
+          <img src="imagenes/estructura-pergola-madera.jpeg" alt="Pérgola y estructura de madera exterior construida por Carpenter Elegua" loading="lazy">
+        </div>
+        <h3>Pérgola y Estructura Exterior</h3>
+        <p>Techumbre y revestimiento de madera para ampliar un espacio exterior con estilo.</p>
+        <a class="prod-pill" href="#contact" data-service="Pérgola / exterior">Cotizar este proyecto</a>
+      </div>
+
+      <div class="prod-card rev d6">
+        <div class="prod-photo">
+          <img src="imagenes/remodelacion-recepcion-oficina.jpeg" alt="Remodelación de recepción de oficina realizada por Carpenter Elegua" loading="lazy">
+        </div>
+        <h3>Remodelación de Recepción</h3>
+        <p>Remodelación integral de área de recepción con mobiliario y acabados a medida.</p>
+        <a class="prod-pill" href="#contact" data-service="Oficina / negocio">Cotizar este proyecto</a>
+      </div>
+
+    </div>
+    <p class="prod-note rev">Cada proyecto es único — cuéntanos tu idea y te ayudamos a darle forma con un diseño hecho a tu medida.</p>
+  </div>
+</section>
+
+<!-- WHY -->
+<section id="why" class="section bg-navy">
+  <div class="why-bg" aria-hidden="true"></div>
+  <canvas id="pcanvasWhy" class="particle-canvas" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <div class="why-grid">
+      <div class="why-img-wrap rev from-r">
+        <div class="why-img-main">
+          <img
+            src="imagenes/barra-vinoteca-madera-1.jpeg"
+            alt="Detalle de carpintería fina en bar de madera fabricado por Carpenter Elegua" loading="lazy">
+        </div>
+        <div class="why-img-badge">
+          <p class="wib-n">A Medida</p>
+          <p class="wib-l">Diseño 100% personalizado</p>
+        </div>
+      </div>
+      <div class="why-content rev">
+        <p class="eyebrow eyebrow--white">Por qué elegirnos</p>
+        <h2 class="heading heading--white heading--shine-dark">La Diferencia Carpenter Elegua</h2>
+        <p class="sub sub--white">Transformar un espacio es una decisión importante — la acompañamos con calidad, oficio y compromiso real.</p>
+        <div class="benefit-list">
+          <div class="benefit">
+            <div class="ben-icon ben-icon-g">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#E8C567" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="3" width="18" height="14" rx="2"/>
+                <path d="M8 21h8M12 17v4"/>
+                <path d="M8 8l3 3 5-5"/>
+              </svg>
+            </div>
+            <div>
+              <h4>Soluciones 100% Personalizadas</h4>
+              <p>Diseñamos cada proyecto a la medida de tu espacio, tus gustos y tus necesidades — nada genérico, nada prefabricado.</p>
+            </div>
+          </div>
+          <div class="benefit">
+            <div class="ben-icon ben-icon-g">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#E8C567" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 2 3 6v6c0 5 4 8.5 9 10 5-1.5 9-5 9-10V6l-9-4z"/>
+              </svg>
+            </div>
+            <div>
+              <h4>Materiales de Alta Calidad</h4>
+              <p>Seleccionamos maderas y materiales pensados para durar, tanto en interiores como en exteriores.</p>
+            </div>
+          </div>
+          <div class="benefit">
+            <div class="ben-icon ben-icon-g">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#E8C567" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="3"/>
+                <path d="M12 2v3M12 19v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2 12h3M19 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/>
+              </svg>
+            </div>
+            <div>
+              <h4>Técnicas Avanzadas</h4>
+              <p>Combinamos oficio tradicional con procesos y herramientas modernas para un acabado impecable.</p>
+            </div>
+          </div>
+          <div class="benefit">
+            <div class="ben-icon ben-icon-g">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#E8C567" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 21s-7-4.35-9.5-9A5.5 5.5 0 0 1 12 6a5.5 5.5 0 0 1 9.5 6c-2.5 4.65-9.5 9-9.5 9z"/>
+              </svg>
+            </div>
+            <div>
+              <h4>Resultados Que Superan Expectativas</h4>
+              <p>Nuestro compromiso es que el resultado final se vea, se sienta y dure más de lo que imaginaste.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CÓMO FUNCIONA -->
+<section id="numbers">
+  <div class="numbers-bg" aria-hidden="true"></div>
+  <div class="numbers-ov" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="section-head section-head--center rev">
+      <p class="eyebrow eyebrow--white">Cómo funciona</p>
+      <h2 class="heading heading--white heading--shine-dark">De Tu Idea a Tu Espacio, en 4 Pasos</h2>
+    </div>
+    <div class="numbers-grid">
+      <div class="number-item rev d1">
+        <p class="num-v">01</p>
+        <p class="num-l">Cuéntanos tu idea y el espacio que quieres transformar</p>
+      </div>
+      <div class="number-item rev d2">
+        <p class="num-v">02</p>
+        <p class="num-l">Visitamos y te presentamos un diseño y cotización a la medida</p>
+      </div>
+      <div class="number-item rev d3">
+        <p class="num-v">03</p>
+        <p class="num-l">Fabricamos cada pieza con materiales de calidad y técnicas avanzadas</p>
+      </div>
+      <div class="number-item rev d4">
+        <p class="num-v">04</p>
+        <p class="num-l">Instalamos con precisión y entregamos un espacio hecho a tu medida</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALERÍA -->
+<section id="galeria">
+  <canvas id="pcanvasGaleria" class="particle-canvas" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <div class="brands-head rev">
+      <p class="eyebrow eyebrow--white">Detalles de Carpintería</p>
+      <h2 class="heading heading--white heading--shine-dark">El Detalle Hace la Diferencia</h2>
+      <p class="brands-sub">Así cuidamos cada acabado, ajuste y terminación en nuestros proyectos.</p>
+    </div>
+    <div class="brands-grid">
+      <div class="brand-card rev d1">
+        <div class="brand-card-inner">
+          <img src="imagenes/tina-madera-exterior-2.jpeg" alt="Detalle de acabado en tina de madera exterior de Carpenter Elegua" loading="lazy">
+        </div>
+      </div>
+      <div class="brand-card rev d2">
+        <div class="brand-card-inner">
+          <img src="imagenes/detalle-persiana-madera.jpeg" alt="Detalle de persianas de madera fabricadas por Carpenter Elegua" loading="lazy">
+        </div>
+      </div>
+      <div class="brand-card rev d3">
+        <div class="brand-card-inner">
+          <img src="imagenes/instalacion-panel-madera.jpeg" alt="Instalación de panel de madera por el equipo de Carpenter Elegua" loading="lazy">
+        </div>
+      </div>
+      <div class="brand-card rev d4">
+        <div class="brand-card-inner">
+          <img src="imagenes/mobiliario-oficina-madera.jpeg" alt="Mobiliario de oficina en madera fabricado por Carpenter Elegua" loading="lazy">
+        </div>
+      </div>
+    </div>
+    <p class="brands-note rev">Carpintería para interiores y exteriores: cocinas, bares, tinas, puertas, closets, pérgolas y mobiliario a medida.</p>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section bg-off">
+  <div class="wrap">
+    <div class="contact-grid">
+
+      <div class="contact-info rev from-l">
+        <div class="contact-info-bg" aria-hidden="true"></div>
+        <div class="contact-info-content">
+          <p class="eyebrow eyebrow--white">Contáctanos</p>
+          <h2 class="heading heading--white">Cuéntanos Tu Proyecto</h2>
+          <p class="sub sub--white" style="margin-bottom:32px">Escríbenos por Facebook, Instagram o completa el formulario y te contactamos para agendar tu cotización.</p>
+          <div class="c-item">
+            <div class="c-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" style="color:#C9A24B" aria-hidden="true"><path d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.1 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0 0 22 12z"/></svg>
+            </div>
+            <div>
+              <p class="c-label">Facebook</p>
+              <p class="c-value"><a href="https://www.facebook.com/share/1CEySWgwtg/" target="_blank" rel="noopener noreferrer">Carpenter Elegua</a></p>
+            </div>
+          </div>
+          <div class="c-item">
+            <div class="c-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#C9A24B" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5"/>
+                <circle cx="12" cy="12" r="4.2"/>
+                <circle cx="17.4" cy="6.6" r="1.1" fill="#C9A24B" stroke="none"/>
+              </svg>
+            </div>
+            <div>
+              <p class="c-label">Instagram</p>
+              <p class="c-value"><a href="https://www.instagram.com/chairesemmanuel" target="_blank" rel="noopener noreferrer">@chairesemmanuel</a></p>
+            </div>
+          </div>
+          <div class="c-item">
+            <div class="c-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" style="color:#C9A24B" aria-hidden="true"><path d="M16.6 5.82a4.28 4.28 0 0 1-2.63-2.4A4.4 4.4 0 0 1 13.7 2h-3.4v13.4a2.6 2.6 0 1 1-1.86-2.49V9.4a6.1 6.1 0 1 0 5.26 6.05V9.16a7.7 7.7 0 0 0 4.5 1.44V7.1a4.28 4.28 0 0 1-1.6-1.28z"/></svg>
+            </div>
+            <div>
+              <p class="c-label">TikTok</p>
+              <p class="c-value"><a href="https://www.tiktok.com/@barbonss" target="_blank" rel="noopener noreferrer">@barbonss</a></p>
+            </div>
+          </div>
+          <div class="c-item">
+            <div class="c-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#C9A24B" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"/>
+                <polyline points="12 6 12 12 16 14"/>
+              </svg>
+            </div>
+            <div>
+              <p class="c-label">Horario</p>
+              <p class="c-value">Lunes a Sábado · 8:00 a.m. – 10:00 p.m.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="rev">
+        <div class="form-wrap">
+          <h3>Solicitar Cotización</h3>
+          <p class="form-sub">Cuéntanos qué quieres construir o remodelar y nos pondremos en contacto contigo.</p>
+          <form id="cForm" novalidate>
+            <div class="frow">
+              <div class="fg">
+                <label class="fl" for="fn">Nombre completo *</label>
+                <input class="fi" type="text" id="fn" name="nombre" placeholder="Su nombre completo" required autocomplete="name">
+              </div>
+              <div class="fg">
+                <label class="fl" for="ft">Teléfono</label>
+                <input class="fi" type="tel" id="ft" name="telefono" placeholder="Su número de contacto" autocomplete="tel">
+              </div>
+            </div>
+            <div class="fg">
+              <label class="fl" for="fs">Tipo de proyecto *</label>
+              <select class="fi" id="fs" name="tipo" required>
+                <option value="">Seleccione una opción</option>
+                <option value="Cocina integral">Cocina integral</option>
+                <option value="Bar / vinoteca">Bar / vinoteca</option>
+                <option value="Tina / deck exterior">Tina / deck exterior</option>
+                <option value="Puertas / closets">Puertas / closets</option>
+                <option value="Pérgola / exterior">Pérgola / exterior</option>
+                <option value="Oficina / negocio">Oficina / negocio</option>
+                <option value="Otro">Otro</option>
+              </select>
+            </div>
+            <div class="fg">
+              <label class="fl" for="fm">Cuéntanos tu idea</label>
+              <textarea class="fi" id="fm" name="mensaje" rows="3" placeholder="Describe el espacio, medidas aproximadas o cualquier detalle que debamos saber..."></textarea>
+            </div>
+            <button type="submit" class="btn-submit">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+              </svg>
+              Enviar Solicitud
+            </button>
+            <p class="form-note" id="formNote" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <div class="foot-bg" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-logo">
+          <span class="logo-mark"><img src="imagenes/logo-carpenter-elegua.jpeg" alt="Carpenter Elegua" class="logo-mark-img"></span>
+          <div class="logo-word">CARPENTER <em>ELEGUA</em></div>
+        </div>
+        <p class="foot-desc">Carpintería y remodelaciones a la medida. Creamos y restauramos espacios con soluciones personalizadas, materiales de alta calidad y técnicas avanzadas en interiores y exteriores.</p>
+        <div class="foot-social">
+          <a href="https://www.facebook.com/share/1CEySWgwtg/" target="_blank" rel="noopener noreferrer" aria-label="Carpenter Elegua en Facebook" class="foot-social-btn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.1 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0 0 22 12z"/></svg>
+          </a>
+          <a href="https://www.instagram.com/chairesemmanuel" target="_blank" rel="noopener noreferrer" aria-label="Carpenter Elegua en Instagram" class="foot-social-btn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg>
+          </a>
+          <a href="https://www.tiktok.com/@barbonss" target="_blank" rel="noopener noreferrer" aria-label="Carpenter Elegua en TikTok" class="foot-social-btn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.6 5.82a4.28 4.28 0 0 1-2.63-2.4A4.4 4.4 0 0 1 13.7 2h-3.4v13.4a2.6 2.6 0 1 1-1.86-2.49V9.4a6.1 6.1 0 1 0 5.26 6.05V9.16a7.7 7.7 0 0 0 4.5 1.44V7.1a4.28 4.28 0 0 1-1.6-1.28z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div>
+        <p class="foot-col-title">Servicios</p>
+        <ul class="foot-links">
+          <li><a href="#services">Cocinas Integrales</a></li>
+          <li><a href="#services">Bares y Vinotecas</a></li>
+          <li><a href="#services">Tinas y Decks Exteriores</a></li>
+          <li><a href="#services">Puertas y Closets</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="foot-col-title">Proyectos</p>
+        <ul class="foot-links">
+          <li><a href="#proyectos">Cocina Integral</a></li>
+          <li><a href="#proyectos">Bar y Vinoteca</a></li>
+          <li><a href="#proyectos">Tina y Sauna de Madera</a></li>
+          <li><a href="#proyectos">Ver todos los proyectos</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="foot-col-title">Contacto</p>
+        <ul class="foot-links">
+          <li><a href="https://www.facebook.com/share/1CEySWgwtg/" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+          <li><a href="https://www.instagram.com/chairesemmanuel" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+          <li><a href="https://www.tiktok.com/@barbonss" target="_blank" rel="noopener noreferrer">TikTok</a></li>
+          <li><a href="#contact">Solicitar Cotización</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <p>© 2026 <span>Carpenter Elegua</span>. Todos los derechos reservados.</p>
+      <p>Carpintería &amp; Remodelaciones a la Medida</p>
+    </div>
+  </div>
+</footer>
+
+<!-- FLOATING ACTION BUTTONS -->
+<div class="fab-stack">
+  <div class="fab-item">
+    <span class="fab-tip">Síguenos en Facebook</span>
+    <a href="https://www.facebook.com/share/1CEySWgwtg/"
+       target="_blank"
+       rel="noopener noreferrer"
+       class="fab-btn fb-btn"
+       aria-label="Visitar Carpenter Elegua en Facebook">
+      <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
+        <path fill="#fff" d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.1 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0 0 22 12z"/>
+      </svg>
+    </a>
+  </div>
+  <div class="fab-item">
+    <span class="fab-tip">Síguenos en Instagram</span>
+    <a href="https://www.instagram.com/chairesemmanuel"
+       target="_blank"
+       rel="noopener noreferrer"
+       class="fab-btn ig-btn"
+       aria-label="Visitar Carpenter Elegua en Instagram">
+      <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#fff" stroke-width="1.75" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="#fff" stroke="none"/></svg>
+    </a>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
